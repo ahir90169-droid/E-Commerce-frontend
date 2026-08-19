@@ -1,0 +1,1286 @@
+/* ================================
+   PREMIUM CHECKOUT DESIGN
+================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+
+}
+
+
+
+body{
+
+    background:#f4f7ff;
+
+}
+
+
+
+/* ================================
+   MAIN PAGE
+================================ */
+
+
+.premium-checkout-page{
+
+    min-height:100vh;
+
+    padding:40px;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #eef2ff,
+        #f8fafc
+    );
+
+}
+
+
+
+
+/* ================================
+   HEADER
+================================ */
+
+
+.checkout-header{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+}
+
+
+
+.checkout-header h1{
+
+    font-size:38px;
+
+    font-weight:700;
+
+    color:#111827;
+
+}
+
+
+
+.checkout-header p{
+
+    margin-top:8px;
+
+    color:#6b7280;
+
+    font-size:15px;
+
+}
+
+
+
+
+.secure-header-badge{
+
+
+    padding:14px 25px;
+
+    border-radius:50px;
+
+    background:white;
+
+    color:#2563eb;
+
+    font-weight:600;
+
+    box-shadow:
+
+    0 10px 30px rgba(37,99,235,.15);
+
+}
+
+
+
+
+
+
+
+/* ================================
+   STEPS
+================================ */
+
+
+.checkout-steps{
+
+
+    max-width:900px;
+
+    margin:0 auto 40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:15px;
+
+
+}
+
+
+
+
+.step{
+
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:12px 20px;
+
+    background:white;
+
+    border-radius:40px;
+
+    color:#9ca3af;
+
+    font-weight:600;
+
+    box-shadow:
+
+    0 8px 20px rgba(0,0,0,.06);
+
+}
+
+
+
+
+.step.active{
+
+
+    color:white;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #4f46e5
+    );
+
+}
+
+
+
+
+.line{
+
+
+    width:70px;
+
+    height:3px;
+
+    background:#dbeafe;
+
+}
+
+
+
+
+
+
+/* ================================
+   MAIN GRID
+================================ */
+
+
+.checkout-wrapper{
+
+
+    max-width:1300px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1.5fr 1fr;
+
+    gap:30px;
+
+
+}
+
+
+
+
+.checkout-left{
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+
+
+
+.checkout-right{
+
+
+    position:sticky;
+
+    top:20px;
+
+    height:max-content;
+
+}
+/* ================================
+   CHECKOUT CARDS
+================================ */
+
+
+.checkout-section-card,
+
+
+.order-summary-card{
+
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:25px;
+
+
+    box-shadow:
+
+    0 15px 40px rgba(0,0,0,.08);
+
+
+    transition:.3s ease;
+
+
+}
+
+
+
+.checkout-section-card:hover,
+
+
+.order-summary-card:hover{
+
+
+    transform:translateY(-5px);
+
+}
+
+
+
+
+
+
+/* ================================
+   SECTION HEADING
+================================ */
+
+
+.section-heading{
+
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+.heading-icon{
+
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:15px;
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    font-size:25px;
+
+
+    background:#eef2ff;
+
+
+}
+
+
+
+.section-heading h2{
+
+
+    font-size:22px;
+
+    color:#111827;
+
+
+}
+
+
+
+.section-heading p{
+
+
+    color:#6b7280;
+
+    font-size:14px;
+
+
+}
+
+
+
+
+
+
+/* ================================
+   FORM
+================================ */
+
+
+.checkout-form-group{
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+.checkout-form-group label{
+
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:#374151;
+
+
+}
+
+
+
+.checkout-form-group input,
+
+
+.checkout-form-group textarea{
+
+
+    width:100%;
+
+    padding:15px 18px;
+
+
+    border-radius:15px;
+
+
+    border:2px solid #e5e7eb;
+
+
+    outline:none;
+
+
+    font-size:15px;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.checkout-form-group textarea{
+
+
+    resize:none;
+
+
+}
+
+
+
+.checkout-form-group input:focus,
+
+
+.checkout-form-group textarea:focus{
+
+
+    border-color:#2563eb;
+
+
+    box-shadow:
+
+    0 0 0 4px rgba(37,99,235,.12);
+
+
+}
+
+
+
+
+
+
+
+/* ================================
+   PAYMENT
+================================ */
+
+
+.payment-options{
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+
+}
+
+
+
+
+.payment-card{
+
+
+    display:flex;
+
+    align-items:center;
+
+
+    gap:15px;
+
+
+    padding:20px;
+
+
+    border-radius:20px;
+
+
+    border:2px solid #e5e7eb;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.payment-card input{
+
+
+    width:20px;
+
+    height:20px;
+
+
+}
+
+
+
+.payment-card:hover{
+
+
+    border-color:#2563eb;
+
+
+    transform:translateY(-3px);
+
+
+}
+
+
+
+
+.active-payment{
+
+
+    border-color:#2563eb;
+
+
+    background:#eff6ff;
+
+
+}
+
+
+
+.payment-icon{
+
+
+    font-size:30px;
+
+
+}
+
+
+
+.payment-card h3{
+
+
+    font-size:17px;
+
+
+    color:#111827;
+
+
+}
+
+
+
+.payment-card p{
+
+
+    font-size:13px;
+
+    color:#6b7280;
+
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   ORDER SUMMARY
+================================ */
+
+
+.summary-title{
+
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+.summary-title h2{
+
+
+    font-size:24px;
+
+
+}
+
+
+
+.summary-title span{
+
+
+    background:#eef2ff;
+
+
+    color:#4f46e5;
+
+
+    padding:8px 15px;
+
+
+    border-radius:30px;
+
+
+    font-size:14px;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+
+
+
+
+
+.checkout-product{
+
+
+    display:flex;
+
+    align-items:center;
+
+
+    gap:15px;
+
+
+    padding:15px 0;
+
+
+    border-bottom:1px solid #e5e7eb;
+
+
+}
+
+
+
+
+
+
+.checkout-product-image{
+
+
+    position:relative;
+
+
+}
+
+
+
+.checkout-product-image img{
+
+
+    width:75px;
+
+    height:75px;
+
+
+    object-fit:cover;
+
+
+    border-radius:15px;
+
+
+}
+
+
+
+
+.product-quantity{
+
+
+    position:absolute;
+
+
+    top:-8px;
+
+    right:-8px;
+
+
+    background:#2563eb;
+
+
+    color:white;
+
+
+    width:25px;
+
+    height:25px;
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    border-radius:50%;
+
+
+    font-size:12px;
+
+
+}
+
+
+
+.checkout-product-info{
+
+
+    flex:1;
+
+
+}
+
+
+
+.checkout-product-info h4{
+
+
+    font-size:15px;
+
+
+    color:#111827;
+
+
+}
+
+
+
+.checkout-product-info p{
+
+
+    color:#6b7280;
+
+
+    font-size:13px;
+
+
+}
+
+
+
+.checkout-product-price{
+
+
+    font-weight:700;
+
+    color:#111827;
+
+
+}
+/* ================================
+   PRICE DETAILS
+================================ */
+
+
+.price-details{
+
+    margin-top:25px;
+
+    padding-top:20px;
+
+    border-top:1px solid #e5e7eb;
+
+}
+
+
+
+.price-row{
+
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:15px;
+
+
+    color:#6b7280;
+
+    font-size:15px;
+
+
+}
+
+
+
+.free-text{
+
+
+    color:#16a34a;
+
+    font-weight:600;
+
+
+}
+
+
+
+.discount-text{
+
+
+    color:#16a34a;
+
+    font-weight:600;
+
+
+}
+
+
+
+
+
+
+
+/* ================================
+   GRAND TOTAL
+================================ */
+
+
+.grand-total{
+
+
+    margin-top:20px;
+
+    padding:20px;
+
+
+    border-radius:20px;
+
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #2563eb,
+
+        #4f46e5
+
+    );
+
+
+    color:white;
+
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+
+}
+
+
+
+.grand-total span{
+
+
+    display:block;
+
+    font-size:16px;
+
+
+}
+
+
+
+.grand-total small{
+
+
+    display:block;
+
+    margin-top:5px;
+
+    opacity:.8;
+
+
+}
+
+
+
+.grand-total strong{
+
+
+    font-size:28px;
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   ORDER BUTTON
+================================ */
+
+
+.premium-order-btn{
+
+
+    width:100%;
+
+
+    margin-top:25px;
+
+
+    padding:18px;
+
+
+    border:none;
+
+
+    border-radius:18px;
+
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #2563eb,
+
+        #06b6d4
+
+    );
+
+
+    color:white;
+
+
+    font-size:18px;
+
+
+    font-weight:700;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+    box-shadow:
+
+
+    0 12px 25px rgba(37,99,235,.3);
+
+
+}
+
+
+
+.premium-order-btn:hover{
+
+
+    transform:translateY(-4px);
+
+
+    box-shadow:
+
+
+    0 18px 35px rgba(37,99,235,.4);
+
+
+}
+
+
+
+.premium-order-btn:disabled{
+
+
+    opacity:.6;
+
+    cursor:not-allowed;
+
+
+}
+
+
+
+
+
+
+
+
+/* ================================
+   BENEFITS
+================================ */
+
+
+.checkout-benefits{
+
+
+    display:grid;
+
+
+    grid-template-columns:repeat(3,1fr);
+
+
+    gap:15px;
+
+
+    margin-top:25px;
+
+
+}
+
+
+
+
+.checkout-benefits div{
+
+
+    background:#f8fafc;
+
+
+    border-radius:18px;
+
+
+    padding:15px 10px;
+
+
+    text-align:center;
+
+
+}
+
+
+
+.checkout-benefits span{
+
+
+    font-size:25px;
+
+
+}
+
+
+
+.checkout-benefits p{
+
+
+    margin-top:8px;
+
+
+    font-size:12px;
+
+
+    color:#6b7280;
+
+
+}
+
+
+
+
+
+
+
+/* ================================
+   EMPTY CART
+================================ */
+
+
+.empty-checkout-cart{
+
+
+    text-align:center;
+
+
+    padding:40px;
+
+
+    color:#6b7280;
+
+
+    font-size:18px;
+
+
+}
+
+
+
+.empty-checkout-cart:first-letter{
+
+
+    font-size:40px;
+
+
+}
+
+
+
+
+
+
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+
+@media(max-width:1000px){
+
+
+    .checkout-wrapper{
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+    .checkout-right{
+
+
+        position:static;
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+@media(max-width:700px){
+
+
+    .premium-checkout-page{
+
+
+        padding:20px;
+
+    }
+
+
+
+    .checkout-header{
+
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:20px;
+
+
+    }
+
+
+
+    .checkout-header h1{
+
+
+        font-size:28px;
+
+
+    }
+
+
+
+
+    .checkout-steps{
+
+
+        flex-wrap:wrap;
+
+    }
+
+
+
+    .line{
+
+
+        display:none;
+
+    }
+
+
+
+    .checkout-section-card,
+
+
+    .order-summary-card{
+
+
+        padding:20px;
+
+    }
+
+
+
+    .checkout-product{
+
+
+        flex-wrap:wrap;
+
+    }
+
+
+
+    .checkout-product-price{
+
+
+        width:100%;
+
+
+    }
+
+
+
+    .checkout-benefits{
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+}

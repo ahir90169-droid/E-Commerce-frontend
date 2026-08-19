@@ -1,0 +1,994 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+body{
+    background:#0b0b0b;
+}
+
+
+/* ===========================
+   MAIN CONTAINER
+=========================== */
+
+.premium-login{
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    radial-gradient(circle at top left,#2b1700,#0b0b0b 35%),
+    radial-gradient(circle at bottom right,#3a2200,#0b0b0b 40%),
+    #050505;
+
+    overflow:hidden;
+    position:relative;
+
+}
+
+
+/* Background Glow */
+
+.premium-login::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:500px;
+    height:500px;
+
+    background:#ffb300;
+
+    filter:blur(220px);
+
+    opacity:.15;
+
+    top:-180px;
+    left:-180px;
+
+}
+
+.premium-login::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:400px;
+    height:400px;
+
+    background:#ff9800;
+
+    filter:blur(180px);
+
+    opacity:.12;
+
+    right:-150px;
+    bottom:-150px;
+
+}
+
+
+/* ===========================
+   LEFT SIDE
+=========================== */
+
+.left-side{
+
+    width:50%;
+    padding:80px;
+
+    color:#fff;
+
+    position:relative;
+    z-index:10;
+
+}
+
+.left-side h4{
+
+    color:#ffc107;
+
+    font-size:18px;
+
+    margin-bottom:20px;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+}
+
+.left-side h1{
+
+    font-size:68px;
+
+    line-height:78px;
+
+    font-weight:800;
+
+}
+
+.left-side h1 span{
+
+    color:#ffb300;
+
+}
+
+.gold-line{
+
+    width:120px;
+    height:5px;
+
+    background:#ffb300;
+
+    border-radius:50px;
+
+    margin:35px 0;
+
+}
+
+.left-side p{
+
+    color:#d1d1d1;
+
+    font-size:18px;
+
+    line-height:34px;
+
+    width:85%;
+
+}
+
+
+/* ===========================
+   SHOPPING ICON BOX
+=========================== */
+
+.shopping-cart-box{
+
+    margin-top:60px;
+
+    width:140px;
+    height:140px;
+
+    border-radius:35px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.45),
+    inset 0 0 20px rgba(255,193,7,.12);
+
+    transition:.4s;
+
+}
+
+.shopping-cart-box:hover{
+
+    transform:translateY(-10px) scale(1.05);
+
+    box-shadow:
+    0 30px 60px rgba(255,193,7,.25);
+
+}
+
+.bag-icon{
+
+    font-size:65px;
+
+    color:#ffb300;
+
+}
+/* ===========================
+   RIGHT SIDE
+=========================== */
+
+.right-side{
+
+    width:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+
+/* ===========================
+   LOGIN CARD
+=========================== */
+
+.login-card{
+
+    width:470px;
+
+    padding:45px;
+
+    border-radius:28px;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(30px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.45),
+        inset 0 0 20px rgba(255,193,7,.08);
+
+    animation:cardUp .8s ease;
+
+}
+
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo-circle{
+
+    width:75px;
+
+    height:75px;
+
+    border-radius:50%;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:34px;
+
+    color:#111;
+
+    background:linear-gradient(135deg,#ffd54f,#ffb300);
+
+    box-shadow:0 0 25px rgba(255,193,7,.45);
+
+}
+
+
+.login-card h2{
+
+    color:#fff;
+
+    text-align:center;
+
+    margin-top:20px;
+
+    font-size:32px;
+
+    font-weight:700;
+
+}
+
+
+.login-card>span{
+
+    display:block;
+
+    text-align:center;
+
+    color:#cfcfcf;
+
+    margin:10px 0 35px;
+
+}
+
+
+/* ===========================
+   LABEL
+=========================== */
+
+.login-card label{
+
+    display:block;
+
+    color:#fff;
+
+    margin-bottom:10px;
+
+    font-size:14px;
+
+    font-weight:500;
+
+}
+
+
+/* ===========================
+   INPUT BOX
+=========================== */
+
+.input-box{
+
+    width:100%;
+
+    height:58px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:0 18px;
+
+    margin-bottom:22px;
+
+    border-radius:16px;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    transition:.35s;
+
+}
+
+
+.input-box:hover{
+
+    border-color:#ffb300;
+
+    box-shadow:0 0 15px rgba(255,193,7,.18);
+
+}
+
+
+.input-box:focus-within{
+
+    border-color:#ffb300;
+
+    box-shadow:
+        0 0 25px rgba(255,193,7,.28);
+
+}
+
+
+.input-box svg{
+
+    color:#ffb300;
+
+    font-size:18px;
+
+    min-width:18px;
+
+}
+
+
+.input-box input{
+
+    width:100%;
+
+    background:none;
+
+    border:none;
+
+    outline:none;
+
+    color:#fff;
+
+    font-size:15px;
+
+}
+
+
+.input-box input::placeholder{
+
+    color:#9b9b9b;
+
+}
+
+
+/* ===========================
+   PASSWORD ICON
+=========================== */
+
+.eye-icon{
+
+    cursor:pointer;
+
+    color:#ffb300;
+
+    transition:.3s;
+
+}
+
+.eye-icon:hover{
+
+    transform:scale(1.15);
+
+}
+
+
+/* ===========================
+   FORGOT PASSWORD
+=========================== */
+
+.forgot-box{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    margin-top:-8px;
+
+    margin-bottom:28px;
+
+}
+
+
+.forgot-box span{
+
+    color:#ffb300;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+    transition:.3s;
+
+}
+
+
+.forgot-box span:hover{
+
+    color:#ffd54f;
+
+    text-decoration:underline;
+
+}
+/* ===========================
+   LOGIN BUTTON
+=========================== */
+
+.login-btn{
+
+    width:100%;
+    height:58px;
+
+    border:none;
+    outline:none;
+
+    cursor:pointer;
+
+    border-radius:16px;
+
+    margin-top:10px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+
+    font-size:17px;
+    font-weight:600;
+
+    color:#111;
+
+    background:linear-gradient(135deg,#FFD54F,#FFC107,#FFB300);
+
+    transition:.35s;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.login-btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+    left:-120%;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(255,255,255,.35);
+
+    transform:skewX(-30deg);
+
+    transition:.7s;
+
+}
+
+.login-btn:hover::before{
+
+    left:120%;
+
+}
+
+.login-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 15px 35px rgba(255,193,7,.35);
+
+}
+
+
+/* ===========================
+   OR BOX
+=========================== */
+
+.or-box{
+
+    display:flex;
+
+    align-items:center;
+
+    margin:30px 0;
+
+    gap:15px;
+
+}
+
+.or-box div{
+
+    flex:1;
+
+    height:1px;
+
+    background:rgba(255,255,255,.12);
+
+}
+
+.or-box span{
+
+    color:#bdbdbd;
+
+    font-size:13px;
+
+    letter-spacing:1px;
+
+}
+
+
+/* ===========================
+   SOCIAL BUTTONS
+=========================== */
+
+.social-login{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.social-login button{
+
+    flex:1;
+
+    height:54px;
+
+    border-radius:15px;
+
+    border:1px solid rgba(255,255,255,.12);
+
+    background:rgba(255,255,255,.05);
+
+    color:#fff;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:15px;
+
+    transition:.35s;
+
+}
+
+.social-login button svg{
+
+    color:#ffb300;
+
+}
+
+.social-login button:hover{
+
+    transform:translateY(-4px);
+
+    border-color:#ffb300;
+
+    box-shadow:
+    0 10px 30px rgba(255,193,7,.20);
+
+}
+
+
+/* ===========================
+   REGISTER
+=========================== */
+
+.register-text{
+
+    text-align:center;
+
+    margin-top:30px;
+
+    color:#cfcfcf;
+
+    font-size:15px;
+
+}
+
+.register-text span{
+
+    color:#ffb300;
+
+    margin-left:8px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.register-text span:hover{
+
+    color:#FFD54F;
+
+}
+
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes cardUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(60px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+    .premium-login{
+
+        flex-direction:column;
+
+        padding:40px 20px;
+
+    }
+
+    .left-side,
+    .right-side{
+
+        width:100%;
+
+    }
+
+    .left-side{
+
+        text-align:center;
+
+        padding:20px;
+
+    }
+
+    .left-side h1{
+
+        font-size:46px;
+
+        line-height:56px;
+
+    }
+
+    .left-side p{
+
+        width:100%;
+
+    }
+
+    .gold-line{
+
+        margin:25px auto;
+
+    }
+
+    .shopping-cart-box{
+
+        margin:40px auto;
+
+    }
+
+    .login-card{
+
+        width:100%;
+
+        max-width:460px;
+
+        margin-top:20px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .left-side h1{
+
+        font-size:34px;
+
+        line-height:44px;
+
+    }
+
+    .login-card{
+
+        padding:30px 22px;
+
+    }
+
+    .social-login{
+
+        flex-direction:column;
+
+    }
+
+    .logo-circle{
+
+        width:65px;
+        height:65px;
+        font-size:28px;
+
+    }
+
+}
+/* ===================================
+   FLOATING GOLD CIRCLES
+=================================== */
+
+.premium-login .circle1,
+.premium-login .circle2,
+.premium-login .circle3{
+
+    position:absolute;
+    border-radius:50%;
+    filter:blur(2px);
+
+    animation:float 8s ease-in-out infinite;
+
+}
+
+.circle1{
+
+    width:220px;
+    height:220px;
+
+    background:rgba(255,193,7,.08);
+
+    top:8%;
+    left:45%;
+
+}
+
+.circle2{
+
+    width:120px;
+    height:120px;
+
+    background:rgba(255,193,7,.12);
+
+    bottom:10%;
+    right:8%;
+
+    animation-delay:2s;
+
+}
+
+.circle3{
+
+    width:70px;
+    height:70px;
+
+    background:#ffb300;
+
+    opacity:.15;
+
+    top:65%;
+    left:10%;
+
+    animation-delay:4s;
+
+}
+
+
+/* ===================================
+   CARD HOVER
+=================================== */
+
+.login-card{
+
+    transition:.4s;
+
+}
+
+.login-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 35px 70px rgba(0,0,0,.55),
+    0 0 40px rgba(255,193,7,.15);
+
+}
+
+
+
+/* ===================================
+   LOGO ANIMATION
+=================================== */
+
+.logo-circle{
+
+    animation:pulse 3s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+/* ===================================
+   SHOPPING BOX ANIMATION
+=================================== */
+
+.shopping-cart-box{
+
+    animation:bagFloat 4s ease-in-out infinite;
+
+}
+
+@keyframes bagFloat{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+
+
+/* ===================================
+   TEXT GLOW
+=================================== */
+
+.left-side h1 span{
+
+    text-shadow:
+
+    0 0 15px rgba(255,193,7,.5),
+
+    0 0 35px rgba(255,193,7,.3);
+
+}
+
+
+
+/* ===================================
+   FLOAT ANIMATION
+=================================== */
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-25px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}

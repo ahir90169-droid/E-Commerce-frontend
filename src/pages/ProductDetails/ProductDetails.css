@@ -1,0 +1,491 @@
+.product-details-page {
+
+    width:100px;
+    min-height:100vh;
+    background:#f7f7f7;
+    padding:40px 0;
+
+}
+
+
+/* Main Container */
+
+.product-details-container {
+
+    width:88%;
+    max-width:1200px;
+    margin:auto;
+
+    display:flex;
+
+    gap:40px;
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:16px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+/* =====================
+ IMAGE SECTION
+===================== */
+
+
+.product-image-section {
+
+    flex:0.8;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-start;
+
+}
+
+
+
+.product-main-image {
+
+    width:350px;
+
+    height:350px;
+
+    object-fit:contain;
+
+    background:#fafafa;
+
+    border-radius:15px;
+
+    padding:15px;
+
+    border:1px solid #eee;
+
+}
+
+
+
+/* =====================
+ PRODUCT INFO
+===================== */
+
+
+.product-details-info {
+
+    flex:1;
+
+    padding:10px 20px;
+
+}
+
+
+
+.product-details-title {
+
+
+    font-size:32px;
+
+    font-weight:700;
+
+    color:#222;
+
+    margin-bottom:12px;
+
+
+}
+
+
+
+.product-category-text {
+
+
+    color:#777;
+
+    font-size:16px;
+
+    margin-bottom:15px;
+
+
+}
+
+
+
+.product-rating-box {
+
+
+    display:inline-block;
+
+    background:#fff3cd;
+
+    color:#d97706;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:15px;
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+/* Price */
+
+
+.product-price-section {
+
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin:20px 0;
+
+
+}
+
+
+
+.product-current-price {
+
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:#2563eb;
+
+
+}
+
+
+
+.product-old-price {
+
+
+    font-size:20px;
+
+    color:#999;
+
+    text-decoration:line-through;
+
+
+}
+
+
+
+/* Stock */
+
+
+.product-stock-status {
+
+
+    display:inline-block;
+
+    color:#16a34a;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+/* Description */
+
+
+.product-description-text {
+
+
+    color:#555;
+
+    font-size:16px;
+
+    line-height:1.7;
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+/* Quantity */
+
+
+.product-qty-box {
+
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+.product-qty-box button {
+
+
+    width:38px;
+
+    height:38px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#111;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+
+}
+
+
+
+.product-qty-box button:hover {
+
+
+    background:#2563eb;
+
+
+}
+
+
+
+.product-qty-box span {
+
+
+    font-size:20px;
+
+    font-weight:600;
+
+
+}
+
+
+
+
+/* Buttons */
+
+
+.product-action-buttons {
+
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:20px;
+
+
+}
+
+
+
+.product-add-cart-btn,
+.product-buy-now-btn {
+
+
+    width:200px;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+
+}
+
+
+
+.product-add-cart-btn {
+
+
+    background:#ff9900;
+
+    color:white;
+
+
+}
+
+
+
+.product-add-cart-btn:hover {
+
+
+    background:#e68a00;
+
+
+}
+
+
+
+.product-buy-now-btn {
+
+
+    background:#2563eb;
+
+    color:white;
+
+
+}
+
+
+
+.product-buy-now-btn:hover {
+
+
+    background:#1d4ed8;
+
+
+}
+
+
+
+/* Extra Info */
+
+
+.product-extra-info {
+
+
+    margin-top:30px;
+
+    padding-top:20px;
+
+    border-top:1px solid #eee;
+
+
+}
+
+
+
+.product-extra-info p {
+
+
+    font-size:15px;
+
+    color:#444;
+
+    margin:10px 0;
+
+
+}
+
+
+
+
+/* Responsive */
+
+
+@media(max-width:900px){
+
+
+.product-details-container{
+
+    flex-direction:column;
+
+}
+
+
+.product-image-section{
+
+    align-items:center;
+
+}
+
+
+.product-main-image{
+
+    width:300px;
+
+    height:300px;
+
+}
+
+
+.product-details-info{
+
+    padding:0;
+
+}
+
+
+}
+
+
+
+@media(max-width:600px){
+
+
+.product-details-container{
+
+    width:95%;
+
+    padding:20px;
+
+}
+
+
+.product-details-title{
+
+    font-size:25px;
+
+}
+
+
+.product-current-price{
+
+    font-size:28px;
+
+}
+
+
+.product-action-buttons{
+
+    flex-direction:column;
+
+}
+
+
+.product-add-cart-btn,
+.product-buy-now-btn{
+
+    width:100%;
+
+}
+
+
+}
